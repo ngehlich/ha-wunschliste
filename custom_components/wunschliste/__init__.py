@@ -41,7 +41,7 @@ from homeassistant.helpers.storage import Store
 _LOGGER = logging.getLogger(__name__)
 
 DOMAIN = "wunschliste"
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 STORAGE_VERSION = 1
 PANEL_URL = "wunschliste"
 STATIC_URL = "/wunschliste_static/wunschliste-panel.js"
