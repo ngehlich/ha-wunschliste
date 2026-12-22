@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.2.1
+
+- Eigenes Icon: Home Assistant zeigt es unter „Geräte & Dienste“ und im Marketplace statt des Platzhalters (ab Home Assistant 2026.3)
+
 ## 1.2.0
 
 - Auch Ideen bei „Zeit statt Geld“ haben jetzt einen Button („Das übernehme ich“). Mehrere können zusagen, die Idee bleibt für alle frei und wird nicht als vergeben angezeigt.
